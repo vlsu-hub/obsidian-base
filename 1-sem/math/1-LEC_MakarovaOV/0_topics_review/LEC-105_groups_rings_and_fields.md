@@ -1,6 +1,6 @@
 ---
 title: LEC-105 Группы, кольца и поля
-date: 2026-12-15
+date: 2026-12-19
 tags:
   - author/the-nataraja
 ---
